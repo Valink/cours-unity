@@ -3,7 +3,7 @@ using UnityEngine.Events;
 
 public class TriggerWithCustomEventBehavior : MonoBehaviour
 {
-    public UnityEvent onTriggerEnterEvent;
+    public UnityEvent onTriggerEnterEvent; 
     public UnityEvent onTriggerExitEvent;
     
     private void OnTriggerEnter(Collider otherCollider)
